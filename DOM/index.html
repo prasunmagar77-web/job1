@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="w-full h-full bg-blue-500 flex justify-center p-10 flex-col">
+        <div class="w-[30px] h-[50px] bg-white flex justify-start rounded w-full p-5">
+            <span class="items-center flex" id="para">0</span>
+        </div>
+        <div class="grid grid-cols-4 p-10 gap-5">
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclick('1')">
+                1
+            </button>
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclick('2')">
+                2
+            </button>
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclick('3')">
+                3
+            </button>
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclick('4')">
+                4
+            </button>
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclick('5')">
+                5
+            </button>
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclick('6')">
+                6
+            </button>
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclick('7')">
+                7
+            </button>
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclick('8')">
+                8
+            </button>
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclick('9')">
+                9
+            </button>
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclick('+')">
+                +
+            </button>
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclick('-')">
+                -
+            </button>
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclick('*')">
+                x
+            </button>
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclick('%')">
+                %
+            </button>
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclick('/')">
+                /
+            </button>
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclear('')">
+                AC
+            </button>
+            <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleCalculate()">
+                =
+            </button>
+             <button class="py-2 rounded bg-red-300 shadow-xl hover:scale-90 cursor-pointer" onclick="handleclick('0')">
+                0
+            </button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

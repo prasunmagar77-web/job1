@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+  <div class="flex justify-center p-10 gap-5">
+    <div class="flex flex-col">
+      <div class="pb-5">
+        <input type="text" placeholder="enter yoru city..." class="border p-1" id="input">
+        <button id="btn" class="bg-red-300 py-2 px-4 rounded ">Search</button>
+      </div>
+      <div class="w-[300px] h-[300px] bg-blue-500 flex justify-center pt-10 rounded shadow-xl text-white">
+        <h1>CityName: <span  id="para"></span></h1>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
